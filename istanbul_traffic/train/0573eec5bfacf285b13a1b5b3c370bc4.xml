@@ -1,0 +1,17 @@
+<annotation>
+  <filename>0573eec5bfacf285b13a1b5b3c370bc4.jpg</filename>
+  <size>
+    <width>640</width>
+    <height>640</height>
+    <depth>3</depth>
+  </size>
+  <object>
+    <name>4</name>
+    <bndbox>
+      <x_c>0.4640625</x_c>
+      <y_c>0.553125</y_c>
+      <width>0.0265625</width>
+      <height>0.140625</height>
+    </bndbox>
+  </object>
+</annotation>

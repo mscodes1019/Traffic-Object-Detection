@@ -1,0 +1,35 @@
+<annotation>
+  <filename>efecc556031bbe34e966b67b3e9e7ecd.jpg</filename>
+  <size>
+    <width>640</width>
+    <height>640</height>
+    <depth>3</depth>
+  </size>
+  <object>
+    <name>3</name>
+    <bndbox>
+      <x_c>0.6296875</x_c>
+      <y_c>0.82578125</y_c>
+      <width>0.10625</width>
+      <height>0.171875</height>
+    </bndbox>
+  </object>
+  <object>
+    <name>4</name>
+    <bndbox>
+      <x_c>0.62734375</x_c>
+      <y_c>0.771875</y_c>
+      <width>0.0421875</width>
+      <height>0.14375</height>
+    </bndbox>
+  </object>
+  <object>
+    <name>2</name>
+    <bndbox>
+      <x_c>0.2265625</x_c>
+      <y_c>0.64296875</y_c>
+      <width>0.20625</width>
+      <height>0.2421875</height>
+    </bndbox>
+  </object>
+</annotation>

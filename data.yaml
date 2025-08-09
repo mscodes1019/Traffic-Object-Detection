@@ -1,0 +1,10 @@
+names:
+- bicycle
+- bus
+- car
+- motorcycle
+- person
+nc: 5
+path: c:\Users\MonsuratAyinde\Desktop\Traffic Object detection\data_yolo
+train: images/train
+val: images/val
